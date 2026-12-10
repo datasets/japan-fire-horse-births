@@ -1,7 +1,7 @@
 {
   "name": "japan-fire-horse-births",
   "title": "Japan birth counts and the Fire Horse years",
-  "description": "Annual Japanese birth counts from 1947 to 2025 and separately defined January\u2013September preliminary counts for 2025 and 2026.",
+  "description": "Births in Japan each year from 1947 to 2025, plus January–September counts for 2025 and 2026. Births fell by a quarter in 1966, a Fire Horse year thought unlucky for daughters; 2026 is the next one.",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -97,41 +97,123 @@
   "views": [
     {
       "name": "annual-births",
-      "title": "Annual births among Japanese nationals in Japan",
+      "title": "Births in Japan: the 1966 Fire Horse dip, and the long decline since",
       "resources": [
         "annual"
       ],
       "specType": "vega-lite",
       "spec": {
         "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
-        "mark": {
-          "type": "line",
-          "color": "#1d4ed8",
-          "strokeWidth": 2
-        },
-        "encoding": {
-          "x": {
-            "field": "year",
-            "type": "quantitative",
-            "axis": {
-              "title": "Year",
-              "format": "d"
+        "width": "container",
+        "height": 300,
+        "layer": [
+          {
+            "mark": {
+              "type": "line",
+              "color": "#1d4ed8",
+              "strokeWidth": 2
+            },
+            "encoding": {
+              "x": {
+                "field": "year",
+                "type": "quantitative",
+                "axis": {
+                  "title": null,
+                  "format": "d"
+                },
+                "scale": {
+                  "domain": [
+                    1945,
+                    2027
+                  ]
+                }
+              },
+              "y": {
+                "field": "births",
+                "type": "quantitative",
+                "scale": {
+                  "zero": true
+                },
+                "axis": {
+                  "title": "Births a year",
+                  "format": "~s"
+                }
+              }
             }
           },
-          "y": {
-            "field": "births",
-            "type": "quantitative",
-            "scale": {
-              "zero": true
+          {
+            "data": {
+              "values": [
+                {
+                  "year": 1966,
+                  "births": 1360974,
+                  "t": "1966 Fire Horse year: down 25%"
+                }
+              ]
             },
-            "axis": {
-              "title": "Births",
-              "format": "~s"
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 8,
+              "dy": 14,
+              "fontSize": 13,
+              "fontWeight": "bold",
+              "color": "#1d4ed8"
+            },
+            "encoding": {
+              "x": {
+                "field": "year",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "births",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "t"
+              }
+            }
+          },
+          {
+            "data": {
+              "values": [
+                {
+                  "year": 1966,
+                  "births": 1360974
+                }
+              ]
+            },
+            "mark": {
+              "type": "point",
+              "filled": true,
+              "size": 60,
+              "color": "#1d4ed8"
+            },
+            "encoding": {
+              "x": {
+                "field": "year",
+                "type": "quantitative"
+              },
+              "y": {
+                "field": "births",
+                "type": "quantitative"
+              }
             }
           }
-        },
-        "width": "container",
-        "height": 300
+        ],
+        "config": {
+          "view": {
+            "stroke": null
+          },
+          "axis": {
+            "labelFontSize": 12,
+            "titleFontSize": 12,
+            "labelColor": "#555555",
+            "titleColor": "#555555",
+            "gridColor": "#e5e5e5",
+            "domainColor": "#999999"
+          }
+        }
       }
     }
   ],

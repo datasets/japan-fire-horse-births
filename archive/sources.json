@@ -1,0 +1,32 @@
+[
+  {
+    "file": "historical-2025.pdf",
+    "url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/nengai25/dl/toukeihyou.pdf",
+    "retrieved": "2026-12-10",
+    "sha256": "e77712ed74fccba9362f5d787d14d8486791e061f5ce938499208f39a4e85eca"
+  },
+  {
+    "file": "annual-2025.pdf",
+    "url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei25/dl/06_gaikyoR07.pdf",
+    "retrieved": "2026-12-10",
+    "sha256": "614cff30951c61ed20b86f7942d491a2934be1cca6a9e5b133e0035fdf8f7b0e"
+  },
+  {
+    "file": "preliminary-2026-09.pdf",
+    "url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/s2026/dl/202609.pdf",
+    "retrieved": "2026-12-10",
+    "sha256": "d576499ee3692d20cc9af5b0a61cd97db6378858937992e6c60da01f806cf926"
+  },
+  {
+    "file": "mhlw-terms.html",
+    "url": "https://www.mhlw.go.jp/chosakuken/index.html",
+    "retrieved": "2026-12-10",
+    "sha256": "094afd93700b959f3d8d99ae1b7dbf5f8f4d4bf5a70c525f6f9c06f72d0b7265"
+  },
+  {
+    "file": "public-data-license.html",
+    "url": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+    "retrieved": "2026-12-10",
+    "sha256": "fb7f8fc43d1bd0bafd613744f21d1ea14e21934db63436749bfd07a6bf293952"
+  }
+]

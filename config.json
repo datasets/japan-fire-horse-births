@@ -1,0 +1,7 @@
+{
+  "contentExclude": [
+    "archive/",
+    "scripts/",
+    ".github/"
+  ]
+}

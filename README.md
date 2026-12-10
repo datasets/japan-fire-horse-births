@@ -2,7 +2,7 @@ Japanese annual birth counts from 1947 to 2025, plus a separate comparison of Ja
 
 ## What stands out
 
-Annual births fell by a quarter in the Fire Horse year of 1966. The 2025 count, about 671,000, was less than half that earlier low. Preliminary registrations in January–September 2026 were down just 0.3% on the same months of 2025.
+Annual births fell by a quarter in 1966, a Fire Horse year in the zodiac calendar, which superstition holds is unlucky for daughters. 2026 is the next Fire Horse year. The 2025 count, about 671,000, was less than half that earlier low. Preliminary registrations in January–September 2026 were down just 0.3% on the same months of 2025.
 
 ## Coverage and method
 

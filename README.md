@@ -1,4 +1,4 @@
-Japanese annual birth counts from 1947 to 2025, plus a separate comparison of January–September preliminary birth registrations in 2025 and 2026.
+Births in Japan fell by a quarter in 1966, a Fire Horse year thought unlucky for daughters, and 2026 is the next one. Japanese annual birth counts from 1947 to 2025, plus a separate comparison of January–September preliminary birth registrations in 2025 and 2026.
 
 ## What stands out
 

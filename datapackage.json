@@ -1,7 +1,7 @@
 {
   "name": "japan-fire-horse-births",
   "title": "Japan birth counts and the Fire Horse years",
-  "description": "Births in Japan each year from 1947 to 2025, plus January–September counts for 2025 and 2026. Births fell by a quarter in 1966, a Fire Horse year thought unlucky for daughters; 2026 is the next one.",
+  "description": "Births in Japan fell by a quarter in 1966, a Fire Horse year thought unlucky for daughters, and 2026 is the next one. Births in Japan each year from 1947 to 2025, plus January–September counts for 2025 and 2026.",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -97,7 +97,7 @@
   "views": [
     {
       "name": "annual-births",
-      "title": "Births in Japan: the 1966 Fire Horse dip, and the long decline since",
+      "title": "Births in Japan fell by a quarter in the 1966 Fire Horse year, and have fallen steadily since the 1970s",
       "resources": [
         "annual"
       ],
@@ -110,7 +110,7 @@
           {
             "mark": {
               "type": "line",
-              "color": "#1d4ed8",
+              "color": "#111827",
               "strokeWidth": 2
             },
             "encoding": {
@@ -158,7 +158,7 @@
               "dy": 14,
               "fontSize": 13,
               "fontWeight": "bold",
-              "color": "#1d4ed8"
+              "color": "#111827"
             },
             "encoding": {
               "x": {
@@ -187,7 +187,7 @@
               "type": "point",
               "filled": true,
               "size": 60,
-              "color": "#1d4ed8"
+              "color": "#111827"
             },
             "encoding": {
               "x": {

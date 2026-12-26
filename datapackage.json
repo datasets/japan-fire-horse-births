@@ -147,15 +147,16 @@
                 {
                   "year": 1966,
                   "births": 1360974,
-                  "t": "1966 Fire Horse year: down 25%"
+                  "t": "1966 Fire Horse|year: down 25%"
                 }
               ]
             },
             "mark": {
               "type": "text",
               "align": "left",
-              "dx": 8,
-              "dy": 14,
+              "dx": -30,
+              "dy": 30,
+              "lineBreak": "|",
               "fontSize": 13,
               "fontWeight": "bold",
               "color": "#111827"

@@ -2,7 +2,7 @@ Births in Japan fell by a quarter in 1966, a Fire Horse year thought unlucky for
 
 ## What stands out
 
-Annual births fell by a quarter in 1966, a Fire Horse year in the zodiac calendar, which superstition holds is unlucky for daughters. 2026 is the next Fire Horse year. The 2025 count, about 671,000, was less than half that earlier low. Preliminary registrations in January–September 2026 were down just 0.3% on the same months of 2025.
+Annual births fell by a quarter in 1966, a Fire Horse year in the zodiac calendar, which superstition holds is unlucky for daughters. 2026 is the next Fire Horse year. The 2025 count, about 671,000, was less than half that earlier low. Preliminary registrations in January–September 2026 were down 0.3% on the same months of 2025. [October's births](https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/geppo/s2026/dl/202610.pdf), not in this dataset yet, fell 4.4%, which makes it 0.8% over ten months.
 
 ## Stories from this data
 
